@@ -1,0 +1,6 @@
+streamlit
+amazon-textract-textractor
+boto3
+pandas
+pdf2image
+langchain-aws
